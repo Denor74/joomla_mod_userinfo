@@ -1,0 +1,11 @@
+MOD_USERINFO="Модуль вывода информации о пользователе"
+MOD_USERINFO_DESCRIPTION="Модуль выводит логин или полноя имя пользователя."
+MOD_USERINFO_LOGIN="Логин пользователя"
+MOD_USERINFO_MODULE_DESC="Модуль вывода имени пользователя (логин или полное имя)"
+MOD_USERINFO_SUFFIX_CLASS="Суффикс класса модуля"
+MOD_USERINFO_SUFFIX_CLASS_DESCRIPTION="Дополнительный CSS-класс для стилизации модуля"
+MOD_USERINFO_TYPE_NAME="Тип отображаемого имени"
+MOD_USERINFO_TYPE_NAME_DESCRIPTION="Выберите, что выводить: логин или полное имя"
+MOD_USERINFO_FULL_NAME="Полное имя"
+
+

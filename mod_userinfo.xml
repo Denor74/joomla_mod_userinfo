@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" version="3.0" method="upgrade">
+    <name>MOD_USERINFO</name>
+    <author>Denis Rykov</author>
+	<creationDate>January 2026</creationDate>
+	<copyright>Copyright (C) 2026 Denis Rykov</copyright>
+	<license>http://www.gnu.org/licenses GNU/GPL</license>
+    <authorEmail>den.developer@mail.ru</authorEmail>
+    <version>1.0.0</version>
+    <description>MOD_USERINFO_MODULE_DESC</description>
+    <files>
+        <filename module="mod_userinfo">mod_userinfo.php</filename>
+		<filename>mod_userinfo.xml</filename>
+		<filename>index.html</filename>
+        <folder>tmpl</folder>
+		<folder>language</folder>
+    </files>
+	<language tag="en-GB">en-GB.mod_userinfo.ini</language>
+	<language tag="en-GB">en-GB.mod_userinfo.sys.ini</language>
+	<language tag="ru-RU">ru-RU.mod_userinfo.ini</language>
+	<language tag="ru-RU">ru-RU.mod_userinfo.sys.ini</language>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="display_type"
+                    type="list"
+                    default="userinfo"
+                    label="MOD_USERINFO_TYPE_NAME"
+                    description="MOD_USERINFO_TYPE_NAME_DESCRIPYION">
+                    <option value="username">MOD_USERINFO_LOGIN</option>
+                    <option value="name">MOD_USERINFO_FULL_NAME</option>
+                </field>
+                <field
+                    name="moduleclass_sfx"
+                    type="text"
+                    label="MOD_USERINFO_SUFFIX_CLASS"
+                    description="MOD_USERINFO_SUFFIX_CLASS_DESCRIPTION" />
+            </fieldset>
+        </fields>
+    </config>
+</extension>
